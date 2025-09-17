@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Epixelab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#4361ee',
+              secondary: '#3a0ca3',
+              accent: '#f72585',
+              light: '#f8f9fa',
+              dark: '#212529',
+            },
+            fontFamily: {
+              poppins: ['Poppins', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .hero-bg {
+        background: linear-gradient(
+            120deg,
+            rgba(67, 97, 238, 0.9),
+            rgba(58, 12, 163, 0.85)
+          ),
+          url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="white" opacity="0.2" width="10" height="10"/></svg>');
+        background-size: cover;
+      }
+      .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+      .device-mockup {
+        filter: drop-shadow(0 25px 25px rgba(0, 0, 0, 0.15));
+      }
+    </style>
+  </head>
+  <body class="font-poppins bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-10">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <div class="flex items-center">
+          <span class="text-primary font-bold text-2xl">Epixelab</span>
+        </div>
+        <div class="hidden md:flex space-x-10">
+          <a href="#" class="text-gray-700 hover:text-primary font-medium"
+            >Home</a
+          >
+          <a href="#" class="text-gray-700 hover:text-primary font-medium"
+            >Features</a
+          >
+          <a href="#" class="text-gray-700 hover:text-primary font-medium"
+            >Pricing</a
+          >
+          <a href="#" class="text-gray-700 hover:text-primary font-medium"
+            >Testimonials</a
+          >
+          <a href="#" class="text-gray-700 hover:text-primary font-medium"
+            >Contact</a
+          >
+        </div>
+        <div class="hidden md:block">
+          <button
+            class="bg-primary hover:bg-secondary text-white font-medium py-2 px-6 rounded-full transition duration-300"
+          >
+            Get Started
+          </button>
+        </div>
+        <div class="md:hidden">
+          <button id="menu-btn" class="text-gray-700">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white px-4 pt-2 pb-4">
+        <a href="#" class="block py-2 text-gray-700 hover:text-primary">Home</a>
+        <a href="#" class="block py-2 text-gray-700 hover:text-primary"
+          >Features</a
+        >
+        <a href="#" class="block py-2 text-gray-700 hover:text-primary"
+          >Pricing</a
+        >
+        <a href="#" class="block py-2 text-gray-700 hover:text-primary"
+          >Testimonials</a
+        >
+        <a href="#" class="block py-2 text-gray-700 hover:text-primary"
+          >Contact</a
+        >
+        <button
+          class="mt-2 w-full bg-primary hover:bg-secondary text-white font-medium py-2 px-4 rounded-full"
+        >
+          Get Started
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white pt-32 pb-20 px-4">
+      <div class="container mx-auto max-w-6xl">
+        <div class="flex flex-col md:flex-row items-center">
+          <div class="md:w-1/2 mb-10 md:mb-0">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">
+              Boost Your Startup Growth with Epixelab
+            </h1>
+            <p class="text-xl mb-8 opacity-90">
+              A fully responsive frontend website designed to help startups and
+              small businesses succeed across all devices.
+            </p>
+            <div
+              class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4"
+            >
+              <button
+                class="bg-white text-primary font-medium py-3 px-8 rounded-full hover:bg-gray-100 transition duration-300"
+              >
+                Get Started
+              </button>
+              <button
+                class="bg-transparent border-2 border-white text-white font-medium py-3 px-8 rounded-full hover:bg-white hover:text-primary transition duration-300"
+              >
+                View Demo
+              </button>
+            </div>
+          </div>
+          <div class="md:w-1/2 flex justify-center">
+            <img
+              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='350' viewBox='0 0 500 350'><rect width='500' height='350' fill='white' rx='20' ry='20'/><circle cx='250' cy='50' r='20' fill='%234361ee'/><rect x='100' y='100' width='300' height='150' fill='%23f1f5f9'/><circle cx='250' cy='275' r='30' fill='%234361ee'/></svg>"
+              alt="Website Mockup"
+              class="device-mockup w-full max-w-md"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Responsive Design Section -->
+    <section class="py-16 px-4 bg-white">
+      <div class="container mx-auto max-w-6xl">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">
+            Perfectly Responsive on Every Device
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Epixelab is engineered to provide an optimal viewing experience
+            across a wide range of devices
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-light p-8 rounded-2xl text-center feature-card transition duration-300"
+          >
+            <div
+              class="bg-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6"
+            >
+              <i class="fas fa-desktop text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-4">Extra Large Screens</h3>
+            <p class="text-gray-600">
+              Looks stunning on desktop monitors and large screens with
+              optimized content layout.
+            </p>
+          </div>
+
+          <div
+            class="bg-light p-8 rounded-2xl text-center feature-card transition duration-300"
+          >
+            <div
+              class="bg-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6"
+            >
+              <i class="fas fa-laptop text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-4">Large & Medium Screens</h3>
+            <p class="text-gray-600">
+              Perfectly adapted for laptops and tablets with intuitive
+              navigation and layout.
+            </p>
+          </div>
+
+          <div
+            class="bg-light p-8 rounded-2xl text-center feature-card transition duration-300"
+          >
+            <div
+              class="bg-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6"
+            >
+              <i class="fas fa-mobile-alt text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-4">Small Phone Screens</h3>
+            <p class="text-gray-600">
+              Flawless experience on mobile devices with touch-friendly
+              interfaces and fast loading.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 px-4 bg-gray-50">
+      <div class="container mx-auto max-w-6xl">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">
+            Designed for Growth
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Epixelab includes everything startups need to establish a strong
+            online presence
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300"
+          >
+            <div class="text-primary text-2xl mb-4">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Fast Performance</h3>
+            <p class="text-gray-600">
+              Optimized for speed and quick loading times.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300"
+          >
+            <div class="text-primary text-2xl mb-4">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Modern Design</h3>
+            <p class="text-gray-600">
+              Clean, professional design that converts visitors.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300"
+          >
+            <div class="text-primary text-2xl mb-4">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Clean Code</h3>
+            <p class="text-gray-600">
+              Well-structured code that's easy to customize.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300"
+          >
+            <div class="text-primary text-2xl mb-4">
+              <i class="fas fa-searchengin"></i>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">SEO Friendly</h3>
+            <p class="text-gray-600">
+              Built with best practices for search engine visibility.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="py-16 px-4 bg-white">
+      <div class="container mx-auto max-w-6xl">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">
+            What Our Clients Say
+          </h2>
+          <p class="text-xl text-gray-600">
+            Startups and small businesses growing with Epixelab
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-light p-8 rounded-2xl">
+            <div class="flex items-center mb-4">
+              <div class="text-yellow-400">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+            <p class="text-gray-700 mb-6">
+              "Epixelab helped our startup establish a professional online
+              presence that works perfectly on all devices. Our conversion rate
+              increased by 40% after launch!"
+            </p>
+            <div class="flex items-center">
+              <div
+                class="bg-primary w-12 h-12 rounded-full flex items-center justify-center text-white font-bold mr-4"
+              >
+                JD
+              </div>
+              <div>
+                <h4 class="font-semibold">John Doe</h4>
+                <p class="text-gray-600">CEO, TechStart</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-light p-8 rounded-2xl">
+            <div class="flex items-center mb-4">
+              <div class="text-yellow-400">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+            <p class="text-gray-700 mb-6">
+              "The responsive design is flawless. Our customers can now easily
+              access our site from any device, which has significantly improved
+              our customer engagement."
+            </p>
+            <div class="flex items-center">
+              <div
+                class="bg-accent w-12 h-12 rounded-full flex items-center justify-center text-white font-bold mr-4"
+              >
+                AS
+              </div>
+              <div>
+                <h4 class="font-semibold">Anna Smith</h4>
+                <p class="text-gray-600">Founder, BloomBox</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-light p-8 rounded-2xl">
+            <div class="flex items-center mb-4">
+              <div class="text-yellow-400">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+            </div>
+            <p class="text-gray-700 mb-6">
+              "As a small business owner, I needed a website that would
+              represent my brand professionally. Epixelab exceeded my
+              expectations in every way."
+            </p>
+            <div class="flex items-center">
+              <div
+                class="bg-secondary w-12 h-12 rounded-full flex items-center justify-center text-white font-bold mr-4"
+              >
+                MJ
+              </div>
+              <div>
+                <h4 class="font-semibold">Mike Johnson</h4>
+                <p class="text-gray-600">Owner, Crafted Goods</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 px-4 bg-primary">
+      <div class="container mx-auto max-w-4xl text-center text-white">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">
+          Ready to Boost Your Business Growth?
+        </h2>
+        <p class="text-xl mb-10 max-w-2xl mx-auto">
+          Join hundreds of startups and small businesses using Epixelab to
+          create stunning, responsive websites that convert visitors into
+          customers.
+        </p>
+        <div
+          class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4"
+        >
+          <button
+            class="bg-white text-primary font-medium py-3 px-8 rounded-full hover:bg-gray-100 transition duration-300"
+          >
+            Get Started Now
+          </button>
+          <button
+            class="bg-transparent border-2 border-white text-white font-medium py-3 px-8 rounded-full hover:bg-white hover:text-primary transition duration-300"
+          >
+            View Pricing
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12 px-4">
+      <div class="container mx-auto max-w-6xl">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+            <h3 class="text-xl font-bold mb-4">Epixelab</h3>
+            <p class="text-gray-400">
+              Helping startups and small businesses grow with responsive web
+              solutions.
+            </p>
+          </div>
+          <div>
+            <h4 class="font-semibold mb-4">Quick Links</h4>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white">Home</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white">Features</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white">Pricing</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-semibold mb-4">Resources</h4>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white"
+                  >Documentation</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white">Blog</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white">Support</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white">FAQ</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-semibold mb-4">Connect With Us</h4>
+            <div class="flex space-x-4">
+              <a href="#" class="text-gray-400 hover:text-white"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="text-gray-400 hover:text-white"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="text-gray-400 hover:text-white"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="text-gray-400 hover:text-white"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-t border-gray-800 mt-10 pt-6 text-center text-gray-400"
+        >
+          <p>&copy; 2023 Epixelab. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      document
+        .getElementById('menu-btn')
+        .addEventListener('click', function () {
+          const menu = document.getElementById('mobile-menu');
+          menu.classList.toggle('hidden');
+        });
+    </script>
+  </body>
+</html>

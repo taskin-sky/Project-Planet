@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Planet of Projects</title>
+
+    <link rel="icon" href="./public/logo/logo1.png" type="icon" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body class="bg-amber-50 font-['Poppins']">
+    <nav class="bg-[#CBDCEB] p-4 border-b-2 border-[#31326F]">
+      <div class="flex justify-between">
+        <!-- Clickable Image -->
+        <div id="clickableDiv" class="cursor-pointer">
+          <img
+            class="w-[50px] h-[50px] transition-transform duration-1000 ease-in-out hover:rotate-[360deg]"
+            src="./public/logo/logo1.png"
+            alt="Logo"
+          />
+        </div>
+
+        <ul
+          class="flex justify-between items-center gap-[30px] font-semibold text-[#31326F]"
+        >
+          <li
+            class="text-lg font-bold hover:scale-125 hover:bg-amber-50 hover:p-1 hover:rounded-lg hover:border-2 hover:border-[#31326F] transition-all"
+          >
+            Home
+          </li>
+          <li
+            class="hover:scale-125 hover:bg-amber-50 hover:p-1 hover:rounded-lg hover:border-2 hover:border-[#31326F] transition-all"
+          >
+            About
+          </li>
+          <li
+            class="hover:scale-125 hover:bg-amber-50 hover:p-1 hover:rounded-lg hover:border-2 hover:border-[#31326F] transition-all"
+          >
+            Projects
+          </li>
+          <li
+            class="hover:scale-125 hover:bg-amber-50 hover:p-1 hover:rounded-lg hover:border-2 hover:border-[#31326F] transition-all"
+          >
+            Contact
+          </li>
+        </ul>
+
+        <div
+          class="flex flex-col justify-between w-[50px] h-[50px] mt-[-7px] mr-6 rounded-full border-4 border-[#31326F]"
+        >
+          <div class="rounded-full border-1 border-amber-50">
+            <img
+              class="rounded-full border-2 border-[#31326F] hover:scale-150"
+              src="./public/profile/TaskinCartoonFace.avif"
+              alt=""
+            />
+          </div>
+          <p
+            class="text-[12px] whitespace-nowrap ml-[-24px] mt-1 font-semibold text-[#31326F]"
+          >
+            Taskin Mubassir
+          </p>
+        </div>
+      </div>
+    </nav>
+
+    <section class="relative">
+      <!-- Main Content -->
+
+      <!-- Modal Overlay -->
+
+      <!-- Modal Box -->
+      <div
+        id="modalOverlay"
+        class="w-screen h-[500px] bg-[#CBDCEB] rounded shadow-lg relative flex-col items-center justify-center z-50 hidden"
+      >
+        <h2 class="text-2xl font-bold mb-4">About Us</h2>
+        <p class="text-center px-40">
+          Project Planet is an innovative online platform designed to empower
+          creators by providing a dedicated space where they can showcase their
+          personal projects to a global audience, while also discovering and
+          drawing inspiration from the diverse work of other innovators across
+          various fields and disciplines.
+        </p>
+        <!-- Close Button -->
+        <button
+          id="closeModal"
+          class="absolute top-2 right-2 px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600"
+        >
+          Close
+        </button>
+
+        <img
+          class="w-[300px] h-[300px] absolute top-12 hover:animate-spin opacity-2"
+          src="./public/logo/logo1.png"
+          alt=""
+        />
+        <img
+          class="w-[150px] h-[150px] absolute top-20 right-10 rotate-90 animate-spin"
+          src="./public/logo/logo4.png"
+          alt=""
+        />
+        <img
+          class="w-[50px] h-[50px] absolute bottom-12 right-12 animate-ping"
+          src="./public/logo/logo3.png"
+          alt=""
+        />
+        <img
+          class="w-[100px] h-[100px] absolute left-15 top-30 animate-bounce"
+          src="./public/logo/logo2.png"
+          alt=""
+        />
+        <img
+          class="w-[80px] h-[80px] absolute left-5 bottom-10 rotate-90 animate-pulse"
+          src="./public/logo/logo5.png"
+          alt=""
+        />
+
+        <img
+          class="w-[200px] h-[100px] absolute bottom-15 hover:animate-ping"
+          src="./public/logo/project_planet_1-removebg-preview.png"
+          alt=""
+        />
+      </div>
+
+      <script>
+        const clickableDiv = document.getElementById('clickableDiv');
+        const modalOverlay = document.getElementById('modalOverlay');
+        const closeModal = document.getElementById('closeModal');
+
+        clickableDiv.addEventListener('click', () => {
+          modalOverlay.classList.remove('hidden'); // show modal
+          document.body.classList.add('overflow-hidden'); // prevent background scroll
+        });
+
+        closeModal.addEventListener('click', () => {
+          modalOverlay.classList.add('hidden'); // hide modal
+          document.body.classList.remove('overflow-hidden');
+        });
+
+        // Optional: Close modal if clicking outside the box
+        modalOverlay.addEventListener('click', (e) => {
+          if (e.target === modalOverlay) {
+            modalOverlay.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+          }
+        });
+      </script>
+    </section>
+
+    <section
+      class="mx-[135px] my-[50px] bg-[#CBDCEB] text-[#31326F] p-10 rounded-2xl hover:shadow-2xl"
+    >
+      <div class="grid grid-cols-3 gap-[30px]">
+        <div class="col-span-1 rounded-2xl">
+          <div class="flex flex-col justify-between items-center gap-[30px]">
+            <div
+              class="w-[112px] h-[112px] border-3 border-[#31326F] rounded-2xl"
+            >
+              <div
+                class="border-4 w-[108px] h-[108px] border-amber-50 rounded-2xl"
+              >
+                <img
+                  class="w-[100px] h-[100px] border-2 border-[#31326F] rounded-2xl"
+                  src="./public/profile/TaskinCartoonFace.avif"
+                  alt=""
+                />
+              </div>
+            </div>
+
+            <div>
+              <div class="max-w-3xl text-center">
+                <h2 class="text-3xl text-[#31326F] font-bold mb-2">
+                  Recent Projects
+                </h2>
+                <ul class="space-y-3 text-lg">
+                  <li
+                    class="p-2 bg-amber-50 rounded shadow hover:shadow-lg transition-shadow cursor-pointer"
+                  >
+                    1. <span class="font-semibold">Ostad</span>
+                  </li>
+                  <li
+                    class="p-2 bg-amber-50 rounded shadow hover:shadow-lg transition-shadow cursor-pointer"
+                  >
+                    2. <span class="font-semibold">Daily.dev</span>
+                  </li>
+                  <li
+                    class="p-2 bg-amber-50 rounded shadow hover:shadow-lg transition-shadow cursor-pointer"
+                  >
+                    3. <span class="font-semibold">Epixelab</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-span-2">
+          <p class="text-lg mb-6 text-justify">
+            Hello! I am
+            <span class="font-semibold">Taskin Mohammad Mubassir</span>, a
+            Computer Science and Engineering graduate passionate about web
+            development, machine learning, and problem-solving. I enjoy building
+            creative and functional web applications, exploring new
+            technologies, and learning continuously.
+          </p>
+
+          <p class="">
+            Apart from coding, I love football, hiking, and exploring new
+            places. I have experience in HTML, CSS, JavaScript, PHP, Laravel,
+            and Python, and I always strive to improve my skills and take on
+            challenging projects.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="mx-[135px] my-[50px] bg-[#CBDCEB] text-[#31326F] p-10 rounded-2xl hover:shadow-2xl"
+    >
+      <!-- project-1 -->
+      <div class="grid grid-cols-3 gap-7">
+        <div class="col-span-1">
+          <a href="https://taskin-sky.github.io/Epixelab-Home-/"
+            ><p
+              class="px-4 py-2 border-4 border-[#31326F] font-extrabold text-4xl mb-10 text-center"
+            >
+              Epixelab
+            </p></a
+          >
+          <p class="text-justify">
+            Epixelab is a fully responsive frontend website solution
+            specifically designed to accelerate growth for startups and small
+            businesses. Built with modern web technologies, it delivers an
+            exceptional user experience across all devices and screen sizes,
+            from extra-large desktop monitors to small mobile phones. The
+            platform ensures seamless functionality and optimal visual
+            presentation regardless of how customers access your site,
+            eliminating the common challenges of cross-device compatibility.
+            With its clean design, fast loading times, and intuitive navigation,
+            Epixelab helps businesses establish a professional online presence
+            that engages visitors and converts them into loyal customers. The
+            responsive architecture means your website will automatically adapt
+            to provide the best possible experience on any device, helping you
+            reach and connect with your audience wherever they are.
+          </p>
+
+          <div class="flex flex-col gap-8 justify-center mt-20">
+            <button
+              class="bg-amber-50 rounded shadow hover:shadow-lg transition-shadow cursor-pointer"
+            >
+              <a
+                class="flex justify-around items-center p-4"
+                href="https://taskin-sky.github.io/Epixelab-Home-/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Web View
+
+                <img
+                  class="w-[40px] h-[40px]"
+                  src="./projects-pictures/icon/image.png"
+                  alt=""
+                />
+              </a>
+            </button>
+
+            <button
+              class="bg-amber-50 rounded shadow hover:shadow-lg transition-shadow cursor-pointer"
+            >
+              <a
+                class="flex justify-around items-center p-4"
+                href="https://github.com/taskin-sky/Epixelab-Home-"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Source Code
+
+                <img
+                  class="w-[40px] h-[40px]"
+                  src="./projects-pictures/icon/source-code.png"
+                  alt=""
+                />
+              </a>
+            </button>
+          </div>
+        </div>
+
+        <!-- project images -->
+        <div class="col-span-2 grid grid-cols-1 gap-2">
+          <div class="col-span-1">
+            <img
+              class=""
+              src="./public/projects-pictures/Epixelab/desktop-view.png"
+              alt="project image"
+            />
+          </div>
+
+          <div class="col-span-1 grid grid-cols-3 gap-2">
+            <img
+              class="col-span-2"
+              src="./public/projects-pictures/Epixelab/tablet-view.png"
+              alt="project image"
+            />
+
+            <img
+              class="col-span-1"
+              src="./public/projects-pictures/Epixelab/mobile-view.png"
+              alt="project image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="mx-[135px] my-[50px] bg-[#CBDCEB] text-[#31326F] p-10 rounded-2xl hover:shadow-2xl"
+    >
+      <!-- project-1 -->
+      <div class="grid grid-cols-3 gap-7">
+        <div class="col-span-1">
+          <a href="https://taskin-sky.github.io/Epixelab-Home-/"
+            ><p
+              class="px-4 py-2 border-4 border-[#31326F] font-extrabold text-4xl mb-10 text-center"
+            >
+              Daily.dev
+            </p></a
+          >
+          <p class="text-justify">
+            Daily.dev is a professional network for developers that serves as a
+            personalized newsfeed for staying updated with the latest content in
+            the tech industry. The platform aggregates articles, news, and blog
+            posts from thousands of trusted sources across the web, delivering a
+            curated selection of relevant programming and technology content
+            directly to developers. What sets Daily.dev apart is its browser
+            extension that transforms every new tab into a professional
+            dashboard filled with trending developer articles, allowing users to
+            stay informed without disrupting their workflow. The platform uses
+            intelligent algorithms to personalize content recommendations based
+            on users' interests, skills, and reading behavior, ensuring each
+            developer receives content most relevant to their needs. With
+            features like community discussions, bookmarking, and the ability to
+            follow specific topics or technologies, Daily.dev has become an
+            essential tool for programmers looking to stay current with industry
+            trends, learn new skills, and engage with a community of like-minded
+            professionals
+          </p>
+
+          <div class="flex flex-col gap-8 justify-center mt-20">
+            <button
+              class="bg-amber-50 rounded shadow hover:shadow-lg transition-shadow cursor-pointer"
+            >
+              <a
+                class="flex justify-around items-center p-4"
+                href="https://taskin-sky.github.io/daily.dev-clone/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Web View
+
+                <img
+                  class="w-[40px] h-[40px]"
+                  src="./projects-pictures/icon/image.png"
+                  alt=""
+                />
+              </a>
+            </button>
+
+            <button
+              class="bg-amber-50 rounded shadow hover:shadow-lg transition-shadow cursor-pointer"
+            >
+              <a
+                class="flex justify-around items-center p-4"
+                href="https://github.com/taskin-sky/daily.dev-clone"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Source Code
+
+                <img
+                  class="w-[40px] h-[40px]"
+                  src="./projects-pictures/icon/source-code.png"
+                  alt=""
+                />
+              </a>
+            </button>
+          </div>
+        </div>
+
+        <!-- project images -->
+        <div class="col-span-2 grid grid-cols-1 gap-2">
+          <div class="col-span-1">
+            <img
+              class=""
+              src="./projects-pictures/Daily.div/desktop-view.png"
+              alt="project image"
+            />
+          </div>
+
+          <div class="col-span-1 grid grid-cols-3 gap-2">
+            <img
+              class="col-span-2"
+              src="./projects-pictures/Daily.div/tablet-view .png"
+              alt="project image"
+            />
+
+            <img
+              class="col-span-1"
+              src="./projects-pictures/Daily.div/mobile-vieeeew.png"
+              alt="project image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="mx-[135px] my-[50px] bg-[#CBDCEB] text-[#31326F] p-10 rounded-2xl hover:shadow-2xl"
+    >
+      <!-- project-1 -->
+      <div class="grid grid-cols-3 gap-7">
+        <div class="col-span-1">
+          <a href="https://taskin-sky.github.io/Epixelab-Home-/"
+            ><p
+              class="px-4 py-2 border-4 border-[#31326F] font-extrabold text-4xl mb-10 text-center"
+            >
+              Ostad Home Clone
+            </p></a
+          >
+          <p class="text-justify">
+            Ostad is a comprehensive educational technology platform designed to
+            provide accessible and high-quality learning opportunities for
+            students and professionals across diverse fields. Built with modern
+            web technologies, the platform offers an intuitive and engaging
+            learning experience that works seamlessly across all devices, from
+            desktop computers to mobile phones. Ostad features a structured
+            curriculum with expert-led courses, interactive lessons, and
+            practical assignments that help learners develop real-world skills.
+            The platform's responsive design ensures that students can continue
+            their education anytime, anywhere, without compromising on
+            functionality or user experience. With features like progress
+            tracking, peer collaboration, and personalized learning paths, Ostad
+            creates an effective digital learning environment that caters to
+            individual needs while maintaining academic rigor. The platform's
+            adaptive interface provides optimal viewing and interaction whether
+            accessing materials on large screens or mobile devices, making
+            quality education truly accessible to everyone regardless of their
+            location or available technology.
+          </p>
+
+          <div class="flex flex-col gap-8 justify-center mt-20">
+            <button
+              class="bg-amber-50 rounded shadow hover:shadow-lg transition-shadow cursor-pointer"
+            >
+              <a
+                class="flex justify-around items-center p-4"
+                href="https://taskin-sky.github.io/Ostad-homeClone/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Web View
+
+                <img
+                  class="w-[40px] h-[40px]"
+                  src="./projects-pictures/icon/image.png"
+                  alt=""
+                />
+              </a>
+            </button>
+
+            <button
+              class="bg-amber-50 rounded shadow hover:shadow-lg transition-shadow cursor-pointer"
+            >
+              <a
+                class="flex justify-around items-center p-4"
+                href="https://github.com/taskin-sky/Ostad-homeClone"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Source Code
+
+                <img
+                  class="w-[40px] h-[40px]"
+                  src="./projects-pictures/icon/source-code.png"
+                  alt=""
+                />
+              </a>
+            </button>
+          </div>
+        </div>
+
+        <!-- project images -->
+        <div class="col-span-2 grid grid-cols-1 gap-2">
+          <div class="col-span-1">
+            <img
+              class=""
+              src="./projects-pictures/Ostad/d.png"
+              alt="project image"
+            />
+          </div>
+
+          <div class="col-span-1 grid grid-cols-3 gap-2">
+            <img
+              class="col-span-2"
+              src="./projects-pictures/Ostad/t.png"
+              alt="project image"
+            />
+
+            <img
+              class="col-span-1"
+              src="./projects-pictures/Ostad/m.png"
+              alt="project image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
